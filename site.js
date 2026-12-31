@@ -9,7 +9,7 @@
 
   for (const project of projects) {
     const links = project.links || [];
-    const item = el("article", project.image ? "feature" : "row");
+    const item = el("article", project.image ? "feature" : "split row");
 
     if (project.image) {
       const img = el("img");

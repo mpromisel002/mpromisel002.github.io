@@ -35,7 +35,7 @@ const projects = [
   },
   {
     title: "March Madness bracket classifier",
-    text: "A team entry in the Deloitte-sponsored March Madness Data Crunch Competition. The base model, built on KenPom data, reached a log loss of 0.449 on historical data. We paired it with sentiment analysis of Reddit threads to spot overrated teams, and called three upsets in the 2026 bracket.",
+    text: "A team entry in the Deloitte-sponsored March Madness Data Crunch Competition. The base model, built on KenPom data, reached a log loss of 0.449 on historical data. Sentiment analysis of Reddit threads helped spot overrated teams, and the model called three upsets in the 2026 bracket.",
     tools: "Machine learning, sentiment analysis"
   },
   {
@@ -45,12 +45,12 @@ const projects = [
   },
   {
     title: "Mock insurance database",
-    text: "A normalized (3NF/BCNF) relational database for a hypothetical insurance brokerage, designed with a team I led, then loaded with synthetic data and queried in Oracle APEX.",
+    text: "A normalized (3NF/BCNF) relational database for a hypothetical insurance brokerage, designed by a team Michael led, then loaded with synthetic data and queried in Oracle APEX.",
     tools: "SQL, Oracle APEX"
   },
   {
     title: "Undergraduate enrollment after the 2020 recession",
-    text: "My senior thesis in economics. Two 16-variable regression models on 8,282 observations showed that enrollment moved the opposite way in the COVID-19 recession from how it had in past ones.",
+    text: "A senior thesis in economics. Two 16-variable regression models on 8,282 observations showed that enrollment moved the opposite way in the COVID-19 recession from how it had in past ones.",
     tools: "Stata, regression"
   }
 ];

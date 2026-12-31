@@ -14,39 +14,64 @@
 <body>
 <a class="skip" href="#projects">Skip to projects</a>
 
-<header class="hero">
-  <div class="wrap">
-    <nav aria-label="Main">
-      <a href="#projects">Projects</a>
-      <a href="#resume">Resume</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <h1>Michael Promisel</h1>
-    <p class="intro">I’m a data analyst in Pleasantville, New York. I build dashboards, predictive models and small data tools with Python, SQL and Tableau, and I consult for small businesses and startups.</p>
-    <p class="actions">
-      <a class="button" href="resume.pdf">Open resume (PDF)</a>
-      <a href="https://github.com/mpromisel002">GitHub</a>
-      <a href="https://www.linkedin.com/in/michael-promisel/">LinkedIn</a>
-    </p>
-  </div>
-</header>
+<main class="page">
+  <section class="intro">
+    <p class="skills-line"><span>Data Analyst</span> <i>|</i> <span>Business Analyst</span> <i>|</i> <span>Machine Learning</span> <i>|</i> <span>Data Visualization</span></p>
 
-<main>
-  <section id="projects" class="wrap">
+    <div class="split">
+      <div class="profile">
+        <h1>Michael Promisel</h1>
+        <p class="role">Data Analyst, Independent Consultant</p>
+        <img class="photo" src="images/michael-promisel.jpg" alt="Michael Promisel" width="796" height="796">
+        <div class="creds">
+          <div><img src="images/aws.svg" alt="" width="44" height="44"><span>AWS Academy Cloud Security Foundations, 2026</span></div>
+          <div><img src="images/ibm.svg" alt="" width="54" height="44"><span>IBM AI Developer Professional Certificate, 2025</span></div>
+        </div>
+      </div>
+
+      <ul class="highlights">
+        <li>Turns raw data into dashboards, predictive models and clear answers for small businesses and startups, using Python, SQL, Tableau and Claude AI.</li>
+        <li>Built a <a href="https://github.com/mpromisel002/CollegeIQDashboard">desktop app that ranks colleges</a> by academic and culture fit, giving advisors live data from IPEDS, College Scorecard and schools’ Common Data Sets.</li>
+        <li>Created a <a href="https://mpromisel002.github.io/TQQQ-Technical-Analysis-Report/">self-updating web dashboard</a> that finds and scores support levels for the TQQQ Nasdaq ETF.</li>
+        <li>Called three 2026 March Madness upsets, including High Point over Wisconsin and VCU over UNC, with a team-built machine learning model that also mined Reddit for overrated teams.</li>
+        <li>Scored how well House Ways and Means Committee members stay on topic, using natural language processing and an interactive Tableau dashboard.</li>
+        <li>Pinpointed what drives college enrollment by modeling 8,282 observations from three databases in his senior economics thesis.</li>
+        <li>Led a team that designed a mock insurance brokerage database, from data model to Oracle SQL.</li>
+        <li>Coached 20–25 Fordham students in Tableau and machine learning.</li>
+        <li>MS in Business Analytics, 3.93 GPA. BA in Economics, cum laude with honors.</li>
+        <li>Eagle Scout, Scouting’s highest rank.</li>
+      </ul>
+    </div>
+
+    <div class="split strip">
+      <nav aria-label="Contact and profiles">
+        <a class="button" href="resume.pdf">Resume (PDF)</a>
+        <a href="mailto:mpromisel002@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/michael-promisel/">LinkedIn</a>
+        <a href="https://github.com/mpromisel002">GitHub</a>
+      </nav>
+      <div class="orgs">
+        <img class="skidmore" src="images/skidmore.png" alt="Skidmore College" width="817" height="125">
+        <img src="images/fordham.png" alt="Fordham University" width="840" height="226">
+        <img class="upwork" src="images/upwork.svg" alt="Upwork" width="102" height="28">
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
     <h2>Projects</h2>
     <div id="featured"></div>
     <div id="more"></div>
     <noscript><p>The project list needs JavaScript. You can also see my work <a href="https://github.com/mpromisel002">on GitHub</a>.</p></noscript>
   </section>
 
-  <section id="resume" class="resume">
-    <div class="wrap">
+  <section id="resume">
       <div class="resume-head">
         <h2>Resume</h2>
         <a class="button" href="resume.pdf" download="Michael-Promisel-Resume.pdf">Download PDF</a>
       </div>
 
-      <div class="group">
+      <div class="split group">
         <h3>Experience</h3>
         <div>
           <article>
@@ -62,7 +87,7 @@
         </div>
       </div>
 
-      <div class="group">
+      <div class="split group">
         <h3>Education</h3>
         <div>
           <article>
@@ -78,7 +103,7 @@
         </div>
       </div>
 
-      <div class="group">
+      <div class="split group">
         <h3>Skills</h3>
         <dl>
           <dt>Analysis and visualization</dt>
@@ -90,24 +115,8 @@
         </dl>
       </div>
 
-      <div class="group">
-        <h3>Certificates</h3>
-        <dl>
-          <dt>Cloud Security Foundations</dt>
-          <dd>AWS Academy, 2026</dd>
-          <dt>AI Developer Professional Certificate</dt>
-          <dd>IBM, 2025</dd>
-        </dl>
-      </div>
-    </div>
   </section>
 </main>
-
-<footer id="contact" class="wrap">
-  <h2>Contact</h2>
-  <p>Email is the best way to reach me.</p>
-  <p><a class="email" href="mailto:mpromisel002@gmail.com">mpromisel002@gmail.com</a></p>
-</footer>
 
 <script src="projects.js"></script>
 <script src="site.js"></script>
