@@ -54,7 +54,7 @@ h1 { color: var(--navy); font-size: 37px; font-weight: 400; line-height: 1.05; l
 .orgs .skidmore { height: 32px; }
 .orgs .upwork { height: 46px; }
 
-#projects { margin-top: 72px; }
+#projects, #resume { margin-top: 72px; }
 h2 { color: var(--navy); font-size: 34px; font-weight: 700; line-height: 1.2; letter-spacing: -.6px; }
 h3 { color: var(--navy); font-size: 21px; font-weight: 600; line-height: 1.3; letter-spacing: -.2px; }
 h4, dt { color: var(--text); font-size: 17px; font-weight: 600; }
@@ -84,7 +84,7 @@ dd + dt { margin-top: 14px; }
   .creds { max-width: 310px; }
   .strip nav { justify-content: flex-start; flex-wrap: wrap; gap: 12px 20px; }
   .orgs { padding-left: 0; }
-  #projects { margin-top: 52px; }
+  #projects, #resume { margin-top: 52px; }
 }
 @media (max-width: 700px) {
   .skills-line { font-size: 25px; }
